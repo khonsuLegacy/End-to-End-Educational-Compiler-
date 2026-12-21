@@ -1,0 +1,16 @@
+// title: Characters and booleans
+// description: char and bool are not numbers in EduLang: they compare but do not add.
+char grade = 'B';
+bool passed = grade != 'F';
+
+if (passed) {
+    print(grade);
+} else {
+    print('-');
+}
+
+bool p = true;
+bool q = false;
+print(p && q);
+print(p || q);
+print(!p);

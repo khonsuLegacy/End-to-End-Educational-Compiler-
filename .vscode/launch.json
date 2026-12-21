@@ -1,0 +1,72 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug educ_server",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/bin/educ_server",
+      "args": ["--port", "8080", "-v"],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "preLaunchTask": "cmake: build",
+      "MIMode": "gdb",
+      "setupCommands": [
+        { "description": "Pretty-print STL containers",
+          "text": "-enable-pretty-printing", "ignoreFailures": true }
+      ]
+    },
+    {
+      "name": "Debug educc (current file)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/bin/educc",
+      "args": ["--tokens", "--ast", "--tac", "--target", "${file}"],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "preLaunchTask": "cmake: build",
+      "MIMode": "gdb",
+      "setupCommands": [
+        { "description": "Pretty-print STL containers",
+          "text": "-enable-pretty-printing", "ignoreFailures": true }
+      ]
+    },
+    {
+      "name": "Debug a test binary",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/bin/${input:testBinary}",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "preLaunchTask": "cmake: build",
+      "MIMode": "gdb",
+      "setupCommands": [
+        { "description": "Pretty-print STL containers",
+          "text": "-enable-pretty-printing", "ignoreFailures": true }
+      ]
+    },
+    {
+      "name": "Debug educ_server (Windows / MSVC)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/bin/educ_server.exe",
+      "args": ["--port", "8080", "-v"],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "preLaunchTask": "cmake: build"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "testBinary",
+      "type": "pickString",
+      "description": "Which test binary?",
+      "options": ["test_lexer", "test_parser", "test_semantic", "test_ir",
+                  "test_optimizer", "test_codegen", "test_pipeline",
+                  "test_serialize", "test_robustness", "test_server"],
+      "default": "test_lexer"
+    }
+  ]
+}

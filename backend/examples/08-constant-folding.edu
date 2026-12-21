@@ -1,0 +1,11 @@
+// title: Constant folding
+// description: Every expression here is computable at compile time. Compare the two IR columns.
+int a;
+int b;
+int c;
+
+a = 2 * 3 + 4 * 5;
+b = 100 / 4 - 6;
+c = (8 + 2) * (7 - 3);
+
+print(a + b + c);

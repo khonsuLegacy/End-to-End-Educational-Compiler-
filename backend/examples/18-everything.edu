@@ -1,0 +1,16 @@
+// title: All five optimizations
+// description: One program that triggers folding, propagation, algebra, CSE and dead code.
+int base = 4;
+int zero = 0;
+
+int folded = 2 * 3 + 4 * 5;        // constant folding
+int propagated = base + 10;         // constant propagation, then folding
+int simplified = base * 1 + zero;   // algebraic simplification
+int squared = base * base;          // computed once...
+int again = base * base;            // ...and reused by CSE
+int unused = base + base + base;    // its temporaries are dead
+
+print(folded);
+print(propagated);
+print(simplified);
+print(squared + again);

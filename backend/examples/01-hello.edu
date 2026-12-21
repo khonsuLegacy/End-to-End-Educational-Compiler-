@@ -1,0 +1,5 @@
+// title: Hello EduLang
+// description: The smallest useful program: declare, compute, print.
+int a = 10;
+int b = 32;
+print(a + b);

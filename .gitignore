@@ -1,0 +1,23 @@
+# Build output
+build/
+build-*/
+out/
+cmake-build-*/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Compile history database created by the server at run time
+*.db
+*.db-journal
+educ-history.db
+
+# Editors and OS
+.vs/
+.idea/
+*.user
+*.swp
+.DS_Store
+Thumbs.db

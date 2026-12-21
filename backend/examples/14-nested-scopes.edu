@@ -1,0 +1,16 @@
+// title: Nested scopes and shadowing
+// description: An inner block may reuse a name; the Symbol Table tab shows both declarations.
+int x = 1;
+print(x);
+
+{
+    int x = 2;          // shadows the outer x
+    print(x);
+    {
+        int x = 3;
+        print(x);
+    }
+    print(x);
+}
+
+print(x);

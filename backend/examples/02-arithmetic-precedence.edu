@@ -1,0 +1,14 @@
+// title: Arithmetic precedence
+// description: Shows that * binds tighter than +, and the canonical three-address translation.
+// Look at the TAC tab: this produces exactly
+//     t1 = c * d
+//     t2 = b + t1
+//     a  = t2
+// and the Target Code tab turns it into four instructions.
+int a;
+int b = 2;
+int c = 3;
+int d = 4;
+
+a = b + c * d;
+print(a);

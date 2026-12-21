@@ -1,0 +1,9 @@
+// title: for loop
+// description: Summing 1..10. The loop variable lives only inside the for statement.
+int sum = 0;
+
+for (int i = 1; i <= 10; i = i + 1) {
+    sum = sum + i;
+}
+
+print(sum);

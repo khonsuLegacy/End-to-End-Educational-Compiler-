@@ -1,0 +1,13 @@
+// title: if / else
+// description: Branching, and how if/else becomes labels and jumps in the IR.
+int score = 72;
+
+if (score >= 90) {
+    print('A');
+} else {
+    if (score >= 70) {
+        print('B');
+    } else {
+        print('C');
+    }
+}

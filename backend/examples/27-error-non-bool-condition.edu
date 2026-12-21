@@ -1,0 +1,9 @@
+// title: Error: non-bool condition
+// description: EduLang requires conditions to be bool, which catches '=' used for '=='.
+int n = 1;
+if (n) {
+    print(n);
+}
+while (n) {
+    n = n - 1;
+}

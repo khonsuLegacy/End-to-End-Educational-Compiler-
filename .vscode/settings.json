@@ -1,0 +1,15 @@
+{
+  "files.associations": {
+    "*.edu": "c",
+    "*.hpp": "cpp"
+  },
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/backend/include",
+    "${workspaceFolder}/build/_deps/nlohmann_json-src/include"
+  ],
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "editor.rulers": [100],
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}

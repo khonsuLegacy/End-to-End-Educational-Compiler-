@@ -1,0 +1,7 @@
+// title: Error: type mismatch
+// description: float does not fit in an int, and bool is not a number.
+int a = 1.5;
+bool b = true;
+int c = b + 1;
+float ok = 3;
+int back = ok;

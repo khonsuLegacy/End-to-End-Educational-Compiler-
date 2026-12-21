@@ -1,0 +1,11 @@
+// title: Dead code elimination
+// description: Temporaries nobody reads, and a branch constant folding proves is never taken.
+int keep = 1;
+
+if (2 > 3) {
+    print(999);
+} else {
+    print(keep);
+}
+
+print(keep + keep);

@@ -1,0 +1,12 @@
+// title: while loop (gcd)
+// description: Euclid's algorithm. The CFG tab shows the loop's back edge.
+int a = 48;
+int b = 18;
+
+while (b != 0) {
+    int t = b;
+    b = a % b;
+    a = t;
+}
+
+print(a);

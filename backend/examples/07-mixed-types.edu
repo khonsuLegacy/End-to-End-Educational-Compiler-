@@ -1,0 +1,10 @@
+// title: Mixed types and widening
+// description: int widens to float automatically; the IR shows the explicit (float) cast.
+int count = 7;
+float price = 2.5;
+
+float total = count * price;
+print(total);
+
+float half = count / 2.0;
+print(half);

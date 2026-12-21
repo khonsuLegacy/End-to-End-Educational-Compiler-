@@ -1,0 +1,5 @@
+// title: Error: unterminated comment
+// description: A block comment that is never closed.
+int a = 1;
+print(a);
+/* this comment never ends

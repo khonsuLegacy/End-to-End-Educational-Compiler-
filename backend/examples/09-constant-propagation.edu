@@ -1,0 +1,10 @@
+// title: Constant propagation
+// description: A known value flows forward into later expressions, which then fold.
+int x = 5;
+int y;
+int z;
+
+y = x + 10;
+z = y * 2;
+
+print(z);

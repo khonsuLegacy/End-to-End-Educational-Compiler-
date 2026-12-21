@@ -1,0 +1,13 @@
+// title: Common subexpression elimination
+// description: b * c is computed once and reused. Watch the multiply count drop.
+int b = 6;
+int c = 7;
+int x;
+int y;
+int z;
+
+x = b * c;
+y = b * c;
+z = b * c + b * c;
+
+print(x + y + z);

@@ -1,0 +1,17 @@
+// title: Short-circuit logic
+// description: The right operand of && is never evaluated when the left one decides.
+// If '&&' did not short-circuit, the division by zero below would be a runtime
+// error. The IR tab shows the jumps that implement it.
+int z = 0;
+
+if (z > 0 && 10 / z > 1) {
+    print(1);
+} else {
+    print(2);
+}
+
+if (z == 0 || 10 / z > 1) {
+    print(3);
+} else {
+    print(4);
+}

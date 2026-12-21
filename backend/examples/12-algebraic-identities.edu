@@ -1,0 +1,22 @@
+// title: Algebraic simplification
+// description: x*1, x+0, x-0, x*0, x/1 and x-x all simplify without knowing x.
+int x = 9;
+int r;
+
+r = x * 1;
+print(r);
+
+r = x + 0;
+print(r);
+
+r = x - 0;
+print(r);
+
+r = x * 0;
+print(r);
+
+r = x / 1;
+print(r);
+
+r = x - x;
+print(r);

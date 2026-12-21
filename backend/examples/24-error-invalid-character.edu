@@ -1,0 +1,6 @@
+// title: Error: invalid characters
+// description: Characters that are not part of EduLang, each reported with its position.
+int a = 1;
+int b = a @ 2;
+int c = a # 3;
+int d = 1.2.3;

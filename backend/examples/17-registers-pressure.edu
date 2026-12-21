@@ -1,0 +1,12 @@
+// title: Register pressure
+// description: More live values than registers, which forces the allocator to spill.
+int a = 1;
+int b = 2;
+int c = 3;
+int d = 4;
+int e = 5;
+int f = 6;
+int result;
+
+result = (a * b) + (c * d) + (e * f) + (a * d) + (b * e) + (c * f);
+print(result);
